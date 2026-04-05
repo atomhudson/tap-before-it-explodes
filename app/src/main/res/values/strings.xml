@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Tap Before It Explodes</string>
+    <string name="start_game">START GAME</string>
+    <string name="exit">EXIT</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="score_label">SCORE</string>
+    <string name="best_label">BEST</string>
+    <string name="round_label">ROUND</string>
+    <string name="combo_label">COMBO</string>
+    <string name="new_record">NEW RECORD!</string>
+    <string name="high_score_key">high_score</string>
+    <string name="prefs_name">tap_before_explode_prefs</string>
+</resources>

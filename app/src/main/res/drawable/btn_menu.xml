@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#20FFFFFF">
+    <item>
+        <layer-list>
+            <!-- Outer glow shadow -->
+            <item
+                android:left="-1dp"
+                android:top="-1dp"
+                android:right="-1dp"
+                android:bottom="-1dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#08FFFFFF" />
+                    <corners android:radius="31dp" />
+                </shape>
+            </item>
+            <!-- Main button -->
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="135"
+                        android:startColor="#18FFFFFF"
+                        android:centerColor="#0DFFFFFF"
+                        android:endColor="#08FFFFFF"
+                        android:type="linear" />
+                    <stroke
+                        android:width="1.5dp"
+                        android:color="#30FFFFFF" />
+                    <corners android:radius="30dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

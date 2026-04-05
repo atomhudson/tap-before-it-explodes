@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="180"
+                android:startColor="#0A0508"
+                android:centerColor="#12080C"
+                android:endColor="#07070D"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Dramatic red glow centered -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="350dp"
+                android:startColor="#18FF3B5C"
+                android:endColor="#00000000"
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.25" />
+        </shape>
+    </item>
+    <!-- Orange fire glow at bottom -->
+    <item
+        android:top="400dp">
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="250dp"
+                android:startColor="#0CFF8C00"
+                android:endColor="#00000000"
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5" />
+        </shape>
+    </item>
+</layer-list>

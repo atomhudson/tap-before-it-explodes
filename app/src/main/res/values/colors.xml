@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Game Background -->
+    <color name="bg_dark">#07070D</color>
+    <color name="bg_dark_alt">#0D0D18</color>
+    <color name="bg_surface">#10101C</color>
+    <color name="bg_card">#161628</color>
+    <color name="bg_card_border">#252546</color>
+
+    <!-- Glassmorphism Overlay -->
+    <color name="glass_fill">#0CFFFFFF</color>
+    <color name="glass_border">#1AFFFFFF</color>
+    <color name="glass_highlight">#08FFFFFF</color>
+
+    <!-- Wire Colors (Neon) -->
+    <color name="wire_red">#FF3B5C</color>
+    <color name="wire_red_glow">#40FF3B5C</color>
+    <color name="wire_red_dark">#A82840</color>
+    <color name="wire_red_light">#FF6B85</color>
+    <color name="wire_blue">#3B8BFF</color>
+    <color name="wire_blue_glow">#403B8BFF</color>
+    <color name="wire_blue_dark">#2660B8</color>
+    <color name="wire_blue_light">#6BABFF</color>
+    <color name="wire_green">#3BFF7E</color>
+    <color name="wire_green_glow">#403BFF7E</color>
+    <color name="wire_green_dark">#28B858</color>
+    <color name="wire_green_light">#70FFA0</color>
+    <color name="wire_yellow">#FFD83B</color>
+    <color name="wire_yellow_glow">#40FFD83B</color>
+    <color name="wire_yellow_dark">#B89828</color>
+    <color name="wire_yellow_light">#FFE66B</color>
+    <color name="wire_purple">#A855F7</color>
+    <color name="wire_purple_glow">#40A855F7</color>
+    <color name="wire_purple_dark">#7638B0</color>
+    <color name="wire_purple_light">#C88BFF</color>
+    <color name="wire_orange">#FF8C00</color>
+    <color name="wire_orange_glow">#40FF8C00</color>
+    <color name="wire_orange_dark">#B86200</color>
+    <color name="wire_orange_light">#FFB04D</color>
+    <color name="wire_frozen">#88CCEE</color>
+    <color name="wire_frozen_dark">#5599BB</color>
+
+    <!-- Timer / Warning -->
+    <color name="timer_safe">#3BFF7E</color>
+    <color name="timer_warning">#FFB83B</color>
+    <color name="timer_danger">#FF3B5C</color>
+
+    <!-- Accent -->
+    <color name="gold_accent">#FFD700</color>
+    <color name="gold_dark">#B89800</color>
+    <color name="gold_light">#FFE44D</color>
+    <color name="gold_glow">#30FFD700</color>
+
+    <!-- Combo -->
+    <color name="combo_fire">#FF6B2B</color>
+    <color name="combo_fire_dark">#CC4400</color>
+    <color name="combo_super">#A855F7</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F0F0F5</color>
+    <color name="text_secondary">#8888AA</color>
+    <color name="text_muted">#555577</color>
+
+    <!-- Explosion -->
+    <color name="explosion_orange">#FF8C00</color>
+    <color name="explosion_yellow">#FFD700</color>
+
+    <!-- Button gradients -->
+    <color name="btn_red_start">#FF4E6E</color>
+    <color name="btn_red_center">#FF3B5C</color>
+    <color name="btn_red_end">#D42A48</color>
+</resources>

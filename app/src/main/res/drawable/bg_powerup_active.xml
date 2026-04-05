@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer bright neon glow ring -->
+    <item
+        android:left="-3dp"
+        android:top="-3dp"
+        android:right="-3dp"
+        android:bottom="-3dp">
+        <shape android:shape="oval">
+            <solid android:color="#00000000" />
+            <stroke
+                android:width="4dp"
+                android:color="#303BFF7E" />
+            <size
+                android:width="62dp"
+                android:height="62dp" />
+        </shape>
+    </item>
+    <!-- Main neon ring -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#00000000" />
+            <stroke
+                android:width="2.5dp"
+                android:color="@color/wire_green" />
+            <size
+                android:width="56dp"
+                android:height="56dp" />
+        </shape>
+    </item>
+    <!-- Inner fill with bright neon green tint -->
+    <item
+        android:left="3dp"
+        android:top="3dp"
+        android:right="3dp"
+        android:bottom="3dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="25dp"
+                android:startColor="#353BFF7E"
+                android:endColor="#203BFF7E" />
+            <size
+                android:width="50dp"
+                android:height="50dp" />
+        </shape>
+    </item>
+</layer-list>

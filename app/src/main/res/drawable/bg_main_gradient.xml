@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="160"
+                android:startColor="#07070D"
+                android:centerColor="#0E0E1E"
+                android:endColor="#07070D"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Subtle red radial glow at top -->
+    <item
+        android:top="-200dp"
+        android:left="-100dp"
+        android:right="-100dp"
+        android:bottom="200dp">
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="400dp"
+                android:startColor="#12FF3B5C"
+                android:endColor="#00000000"
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.3" />
+        </shape>
+    </item>
+    <!-- Subtle blue radial glow at bottom -->
+    <item
+        android:top="300dp"
+        android:left="-80dp"
+        android:right="-80dp">
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="350dp"
+                android:startColor="#0A3B8BFF"
+                android:endColor="#00000000"
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.7" />
+        </shape>
+    </item>
+</layer-list>
